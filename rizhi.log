@@ -1,0 +1,409 @@
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 21268 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:52636/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:52636
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:52640"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir21268_1589317337"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"56715bc3cb6be0df48f2fd9e4592d10c"}} | headers=HTTPHeaderDict({'Content-Length': '839', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01DB627BC46572B8CAE496CB88028853.d.7220DC4B1298BA1CEB96664501678AC1.e.23"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.7220DC4B1298BA1CEB96664501678AC1.e.23/click {}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.7220DC4B1298BA1CEB96664501678AC1.e.23/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.24/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.24/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.26/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element/f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:52636 "POST /session/56715bc3cb6be0df48f2fd9e4592d10c/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01DB627BC46572B8CAE496CB88028853.d.C446ECF15CA792CEC144B2FB3374BE87.e.47"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:52636/session/56715bc3cb6be0df48f2fd9e4592d10c {}
+DEBUG - connectionpool.py - http://localhost:52636 "DELETE /session/56715bc3cb6be0df48f2fd9e4592d10c HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 19000 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:53124/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:53124
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:53129"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir19000_1003950466"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"ca3880277ca571775383c4cd44bddc57"}} | headers=HTTPHeaderDict({'Content-Length': '839', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.89B5970A4381751A4CDB7482050A9A53.d.EDFC3242540FD67D96E1ECC4B8BE44E1.e.12"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.EDFC3242540FD67D96E1ECC4B8BE44E1.e.12/click {}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.EDFC3242540FD67D96E1ECC4B8BE44E1.e.12/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.13"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.13/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.13/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.15"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.15/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element/f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.15/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:53124 "POST /session/ca3880277ca571775383c4cd44bddc57/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.89B5970A4381751A4CDB7482050A9A53.d.26286D65D91F603C55C919CBC6F1D7CF.e.36"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:53124/session/ca3880277ca571775383c4cd44bddc57 {}
+DEBUG - connectionpool.py - http://localhost:53124 "DELETE /session/ca3880277ca571775383c4cd44bddc57 HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 17236 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:53278/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:53278
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:53281"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir17236_2107685047"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"97c14d296de0121ce3464e0dbc2aaf99"}} | headers=HTTPHeaderDict({'Content-Length': '839', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.56B8D509A5A9047385FD9CB5C53E34B3.d.73738E998AC09B269D983ABBB753E89B.e.13"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.73738E998AC09B269D983ABBB753E89B.e.13/click {}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.73738E998AC09B269D983ABBB753E89B.e.13/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.14"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.14/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.14/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.16"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.16/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element/f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.16/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:53278 "POST /session/97c14d296de0121ce3464e0dbc2aaf99/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.56B8D509A5A9047385FD9CB5C53E34B3.d.EF580343050A83A415F4F12DA7DB5B14.e.37"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:53278/session/97c14d296de0121ce3464e0dbc2aaf99 {}
+DEBUG - connectionpool.py - http://localhost:53278 "DELETE /session/97c14d296de0121ce3464e0dbc2aaf99 HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 26628 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:53443/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:53443
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:53447"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir26628_9420378"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"d79b3b5cfff56605306abd9d61ebc2d2"}} | headers=HTTPHeaderDict({'Content-Length': '836', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.E07C237AAE1364FFF38F4A229D124DE3.d.9F81A10BB6125C0C95F47071291E7EF0.e.23"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.9F81A10BB6125C0C95F47071291E7EF0.e.23/click {}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.9F81A10BB6125C0C95F47071291E7EF0.e.23/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.24/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.24/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.26/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element/f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:53443 "POST /session/d79b3b5cfff56605306abd9d61ebc2d2/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.E07C237AAE1364FFF38F4A229D124DE3.d.7E01C98A14425B7581C204CB1DC21CE9.e.47"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:53443/session/d79b3b5cfff56605306abd9d61ebc2d2 {}
+DEBUG - connectionpool.py - http://localhost:53443 "DELETE /session/d79b3b5cfff56605306abd9d61ebc2d2 HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 13224 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:53602/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:53602
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:53605"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir13224_1710863572"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"699ecde41f9348a8a116e0711d3fb71a"}} | headers=HTTPHeaderDict({'Content-Length': '839', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.36FD8ABB628F5BBEBED8B1453428EDDD.d.0F2CF4267870599FE20C589EC46241FC.e.23"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.0F2CF4267870599FE20C589EC46241FC.e.23/click {}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.0F2CF4267870599FE20C589EC46241FC.e.23/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.24/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.24/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.26/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element/f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:53602 "POST /session/699ecde41f9348a8a116e0711d3fb71a/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.36FD8ABB628F5BBEBED8B1453428EDDD.d.25FAE02F36C5D0705F50CF6668D77B32.e.47"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:53602/session/699ecde41f9348a8a116e0711d3fb71a {}
+DEBUG - connectionpool.py - http://localhost:53602 "DELETE /session/699ecde41f9348a8a116e0711d3fb71a HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 138.0.3351.65
+DEBUG - selenium_manager.py - Required driver: msedgedriver 138.0.3351.65
+DEBUG - selenium_manager.py - msedgedriver 138.0.3351.65 already in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\138.0.3351.65\msedgedriver.exe` in a child process with pid: 20176 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:53750/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:53750
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"138.0.3351.65","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:53753"},"msedge":{"msedgedriverVersion":"138.0.3351.65 (81e3782c3ab423e3e82c7e8495ffe12f403fb50a)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir20176_434849361"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"836c4211f3d72094b97c710e01cf1e02"}} | headers=HTTPHeaderDict({'Content-Length': '838', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A48837BC34C9BC7823BE342C218E0E1E.d.6DFF15311DD6A4053B397F1BF293D540.e.23"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.6DFF15311DD6A4053B397F1BF293D540.e.23/click {}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.6DFF15311DD6A4053B397F1BF293D540.e.23/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.24/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.24/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.26/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element/f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:53750 "POST /session/836c4211f3d72094b97c710e01cf1e02/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A48837BC34C9BC7823BE342C218E0E1E.d.789A5EB3179831F3562D354A43AF7CE6.e.47"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:53750/session/836c4211f3d72094b97c710e01cf1e02 {}
+DEBUG - connectionpool.py - http://localhost:53750 "DELETE /session/836c4211f3d72094b97c710e01cf1e02 HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - Sending stats to Plausible: Props { browser: "microsoftedge", browser_version: "", os: "windows", arch: "amd64", lang: "python", selenium_version: "4.34" }
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 139.0.3405.119
+DEBUG - selenium_manager.py - Reading msedgedriver version from https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS
+WARNING - selenium_manager.py - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\139.0.3405.111\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\139.0.3405.111\msedgedriver.exe` in a child process with pid: 12072 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:59747/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:59747
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"139.0.3405.119","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:59759"},"msedge":{"msedgedriverVersion":"139.0.3405.111 (b50ccf47c3fb64931d6d17d65c3a9fe81f52831f)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir12072_546988830"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"c913d2b4c14ae1c539c06fac1dd106aa"}} | headers=HTTPHeaderDict({'Content-Length': '840', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.48BD44EA6F6D9C5A967301C8E987DE59.d.BBA5F11B04AA707F549944D3E4DA942C.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.BBA5F11B04AA707F549944D3E4DA942C.e.24/click {}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.BBA5F11B04AA707F549944D3E4DA942C.e.24/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.26/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.28"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.28/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element/f.48BD44EA6F6D9C5A967301C8E987DE59.d.259FAC7FB9C4F643A202283CFD039B90.e.28/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:59747 "POST /session/c913d2b4c14ae1c539c06fac1dd106aa/element HTTP/1.1" 404 0
+DEBUG - remote_connection.py - Remote response: status=404 | data={"value":{"error":"invalid session id","message":"invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: MicrosoftEdge=139.0.3405.119)","stacktrace":"\tGetHandleVerifier [0x0x7ff73943e755+22117]\n\t(No symbol) [0x0x7ff73938edd0]\n\tGetHandleVerifier [0x0x7ff7396c4bfc+2669324]\n\t(No symbol) [0x0x7ff73914cde0]\n\t(No symbol) [0x0x7ff73916b59a]\n\t(No symbol) [0x0x7ff7391cfe3b]\n\t(No symbol) [0x0x7ff7391e6f3a]\n\t(No symbol) [0x0x7ff7391ca553]\n\t(No symbol) [0x0x7ff73919eb86]\n\t(No symbol) [0x0x7ff73919de11]\n\t(No symbol) [0x0x7ff73919e9b3]\n\t(No symbol) [0x0x7ff73929907d]\n\t(No symbol) [0x0x7ff7392a5fe8]\n\tGetHandleVerifier [0x0x7ff73951f247+942423]\n\tGetHandleVerifier [0x0x7ff7395281f1+979201]\n\t(No symbol) [0x0x7ff73939c381]\n\t(No symbol) [0x0x7ff739394d34]\n\t(No symbol) [0x0x7ff739394e83]\n\t(No symbol) [0x0x7ff739386fe6]\n\tBaseThreadInitThunk [0x0x7ffdad387374+20]\n\tRtlUserThreadStart [0x0x7ffdae9fcc91+33]\n"}} | headers=HTTPHeaderDict({'Content-Length': '1026', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:59747/session/c913d2b4c14ae1c539c06fac1dd106aa {}
+DEBUG - connectionpool.py - http://localhost:59747 "DELETE /session/c913d2b4c14ae1c539c06fac1dd106aa HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - selenium_manager.py - Selenium Manager binary found at: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+DEBUG - selenium_manager.py - Executing process: D:\2211A\PythonProject25\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+DEBUG - selenium_manager.py - msedgedriver not found in PATH
+DEBUG - selenium_manager.py - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - selenium_manager.py - Detected browser: MicrosoftEdge 139.0.3405.119
+DEBUG - selenium_manager.py - Reading msedgedriver version from https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS
+WARNING - selenium_manager.py - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache
+DEBUG - selenium_manager.py - Driver path: C:\Users\Administrator\.cache\selenium\msedgedriver\win64\139.0.3405.111\msedgedriver.exe
+DEBUG - selenium_manager.py - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+DEBUG - service.py - Started executable: `C:\Users\Administrator\.cache\selenium\msedgedriver\win64\139.0.3405.111\msedgedriver.exe` in a child process with pid: 34680 using 0 to output -3
+DEBUG - remote_connection.py - POST http://localhost:59966/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': []}}}}
+DEBUG - connectionpool.py - Starting new HTTP connection (1): localhost:59966
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"139.0.3405.119","fedcm:accounts":true,"ms:edgeOptions":{"debuggerAddress":"localhost:59974"},"msedge":{"msedgedriverVersion":"139.0.3405.111 (b50ccf47c3fb64931d6d17d65c3a9fe81f52831f)","userDataDir":"C:\\Windows\\SystemTemp\\scoped_dir34680_2085957543"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"14cfaca590b0c77a37a1ddc247ed2b75"}} | headers=HTTPHeaderDict({'Content-Length': '841', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/url {'url': 'http://10.59.9.12:7001/'}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/url HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element {'using': 'link text', 'value': 'µÇÂ¼'}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.32AF2199DA382C1383E63EFB6FDE3E6E.d.ECAF32DA6854D68C3D3D87C8899CB1F2.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.ECAF32DA6854D68C3D3D87C8899CB1F2.e.24/click {}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.ECAF32DA6854D68C3D3D87C8899CB1F2.e.24/click HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element {'using': 'css selector', 'value': '[name="username"]'}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.26"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.26/value {'text': '13485456209', 'value': ['1', '3', '4', '8', '5', '4', '5', '6', '2', '0', '9']}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.26/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element {'using': 'css selector', 'value': '[name="password"]'}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.28"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.28/value {'text': '1234555uuu', 'value': ['1', '2', '3', '4', '5', '5', '5', 'u', 'u', 'u']}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element/f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.28/value HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - POST http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75/element {'using': 'css selector', 'value': '.finish-btn'}
+DEBUG - connectionpool.py - http://localhost:59966 "POST /session/14cfaca590b0c77a37a1ddc247ed2b75/element HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.32AF2199DA382C1383E63EFB6FDE3E6E.d.7F79BA3AAB75DB3AB503ADFDE0E54D07.e.49"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
+DEBUG - remote_connection.py - DELETE http://localhost:59966/session/14cfaca590b0c77a37a1ddc247ed2b75 {}
+DEBUG - connectionpool.py - http://localhost:59966 "DELETE /session/14cfaca590b0c77a37a1ddc247ed2b75 HTTP/1.1" 200 0
+DEBUG - remote_connection.py - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+DEBUG - remote_connection.py - Finished Request
